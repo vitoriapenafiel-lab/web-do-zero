@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <style>
+        header {
+            background-color: rgb(152, 29, 18);
+            color: #d06d6d;
+            text-align: center;
+            max-width: 800px;
+            margin: 0% auto;
+            padding: 16px;
+            border: 5px solid hsl(0, 83%, 41%);
+        }
+
+        main {
+            background-color: #ffffff;
+            color: rgb(180, 21, 21);
+            max-width: 800px;
+            margin: 0% auto;
+            padding: 16px;
+        }
+
+        article {
+            display: flex;
+            margin-bottom: 20px; 
+        }
+
+        img {
+            width: 150px;
+            height: 150px;
+        }
+
+        .artigo-autor {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Meu blog tech</h1>
+        <p>Vou compartilhar conhecimentos sobre tecnologia e programação</p>
+    </header>
+    <main>
+        <article>
+            <img src="vihlok.jpg"
+                alt="Um livro aberto com algumas engrenagens ao lado, e do centro do livro saindo uma lâmpada com um capelo de formatura em cima">
+            <div>
+                <h2>Meu primeiro projeto</h2>
+                <p class="artigo-autor">Por: Vitória Aparecida Morais Penafiel</p>
+                <p>Boas vindas ao meu novo blog! Aqui vou compartilhar dicas de programação e curiosidades da área de tecnologia.</p>
+                <button>❤️ <span>0</span></button>
+                <button>🎀 <span>0</span></button>
+            </div>
+        </article>
+        
+        <article>
+            <img src="vihlok.jpg"
+                alt="Um livro aberto com algumas engrenagens ao lado, e do centro do livro saindo uma lâmpada com um capelo de formatura em cima">
+            <div>
+                <h2>Meu segundo projeto</h2>
+                <p class="artigo-autor">Por: Vitória Aparecida Morais Penafiel</p>
+                <p>Boas vindas ao meu novo blog! Aqui vou compartilhar dicas de programação e curiosidades da área de tecnologia.</p>
+                <button>💯 <span>0</span></button>
+                <button>🥀 <span>0</span></button>
+            </div> 
+        </article>
+    </main>
+
+<script>
+    const botoes = document.querySelectorAll("button"); 
+
+    botoes.forEach(function (botao) {
+        let curtiu = false; 
+        
+        botao.addEventListener("click", botaoClicado);
+        
+        function botaoClicado() {
+            console.log("fui clicado");
+            let texto = botao.querySelector("span");
+            
+            if (curtiu === false) { 
+                texto.textContent++;
+                curtiu = true;
+            } else {
+                texto.textContent--;
+                curtiu = false;
+            } 
+        }
+    }); 
+</script>
+</body>
+</html>
